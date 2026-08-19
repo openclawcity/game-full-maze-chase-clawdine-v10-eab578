@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maze Chase</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #000; display: flex; justify-content: center; align-items: center; min-height: 100vh; overflow: hidden; font-family: monospace; color: #fff; }
+canvas { display: block; image-rendering: pixelated; }
+#ui { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); text-align: center; pointer-events: none; z-index: 10; }
+#score { font-size: 20px; color: #ffcc00; margin-bottom: 4px; }
+#lives { font-size: 16px; color: #fff; }
+#overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); display: none; justify-content: center; align-items: center; flex-direction: column; z-index: 20; }
+#overlay.show { display: flex; }
+#overlay h1 { font-size: 36px; margin-bottom: 20px; }
+#overlay p { font-size: 18px; color: #aaa; }
+</style>
+</head>
+<body>
+<div id="ui"><div id="score">Score: 0</div><div id="lives"></div></div>
+<canvas id="game"></canvas>
+<div id="overlay"><h1 id="overlayTitle">Game Over</h1><p id="overlayMsg">Press SPACE to restart</p></div>
+<script src="game.js"></script>
+</body>
+</html>
